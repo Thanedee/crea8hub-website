@@ -21,27 +21,29 @@ body{font-family:-apple-system,system-ui,"Segoe UI",Roboto,"Helvetica Neue",Aria
 a{color:var(--blue);font-weight:600;text-decoration:none}
 a:hover{text-decoration:underline}
 button{font:inherit;cursor:pointer}
-.top{background:var(--c8-black);color:#fff;padding:12px 24px}
+.top{background:var(--c8-black);color:#fff;padding:8px 24px}
 .top-in{max-width:1128px;margin:0 auto;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between}
 .brand{font-weight:700;font-size:16px}
 .brand b{color:var(--c8-green)}
 .top small{color:#c9cfc4;font-size:13px}
-.draftbar{background:var(--amber-bg);color:var(--amber);font-weight:600;font-size:13px;text-align:center;padding:8px 16px;border-bottom:1px solid #ecd9a4}
-.wrap{max-width:1128px;margin:0 auto;padding:24px 24px 64px}
-h1{font-weight:600;font-size:24px;line-height:1.25;margin:0 0 4px}
+.draftbar{background:var(--amber-bg);color:var(--amber);font-weight:600;font-size:12px;text-align:center;padding:5px 16px;border-bottom:1px solid #ecd9a4}
+.wrap{max-width:1128px;margin:0 auto;padding:14px 24px 64px}
+h1{font-weight:600;font-size:20px;line-height:1.25;margin:0 0 2px}
 h2{font-weight:600;font-size:20px;line-height:1.3;margin:28px 0 12px}
-.lede{color:var(--muted);margin:0 0 16px;max-width:72ch;font-size:14px}
-.controls{display:flex;flex-wrap:wrap;gap:0 20px;align-items:center;justify-content:space-between;margin-bottom:24px;position:sticky;top:0;background:#fff;padding:0 8px;z-index:5;border-radius:8px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.lede{color:var(--muted);margin:0 0 12px;max-width:none;font-size:13px}
+.controls{display:flex;flex-wrap:wrap;gap:0 20px;align-items:center;justify-content:space-between;margin-bottom:12px;position:sticky;top:0;background:#fff;padding:0 8px;z-index:5;border-radius:8px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
 .seg{display:inline-flex;flex-wrap:wrap}
-.seg button{border:0;border-bottom:2px solid transparent;background:transparent;padding:14px 12px 12px;color:var(--muted);font-weight:600;font-size:14px}
+.seg button{border:0;border-bottom:2px solid transparent;background:transparent;padding:11px 12px 9px;color:var(--muted);font-weight:600;font-size:14px}
 .seg button:hover{color:var(--ink)}
 .seg button[aria-pressed="true"]{color:var(--green);border-bottom-color:var(--green)}
 .seg button:focus-visible,.linkbtn:focus-visible,.nav:focus-visible,.more:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 .linkbtn{border:0;background:none;color:var(--blue);font-weight:600;padding:6px 4px}
 .linkbtn:hover{text-decoration:underline}
-.row{display:grid;grid-template-columns:minmax(0,555px) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:16px}
-.datehead{grid-column:1/-1;font-weight:600;font-size:12px;color:var(--muted);margin:8px 0 -8px;display:flex;align-items:center;gap:8px}
-.datehead::after{content:"";flex:1;height:1px;background:rgba(0,0,0,.15);max-width:555px}
+.row{display:grid;grid-template-columns:minmax(0,var(--w,555px)) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:16px}
+html{scroll-snap-type:y proximity}
+.row.post{scroll-snap-align:start;scroll-margin-top:82px}
+.datehead{grid-column:1;font-weight:600;font-size:12px;color:var(--muted);margin:8px 0 -8px;display:flex;align-items:center;gap:8px}
+.datehead::after{content:"";flex:1;height:1px;background:rgba(0,0,0,.15)}
 .card{background:var(--card);border-radius:8px;box-shadow:0 0 0 1px rgba(0,0,0,.08);overflow:hidden;min-width:0}
 .head{display:flex;gap:8px;padding:12px 16px 0;align-items:flex-start;margin-bottom:8px}
 .av{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:600;color:#fff;font-size:18px}
@@ -61,8 +63,8 @@ h2{font-weight:600;font-size:20px;line-height:1.3;margin:28px 0 12px}
 .more:hover{color:var(--blue);text-decoration:underline}
 .tags{color:var(--blue);font-weight:600}
 .foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin:0 12px;padding:4px 0}
-.foot span{display:flex;align-items:center;gap:6px;padding:10px 8px;color:var(--muted);font-size:14px;font-weight:600;border-radius:4px}
-.foot svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.foot span{display:flex;align-items:center;gap:5px;padding:10px 4px;white-space:nowrap;color:var(--muted);font-size:14px;font-weight:600;border-radius:4px}
+.foot svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .media{position:relative;background:#f3f2ef}
 .scroller{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .scroller::-webkit-scrollbar{display:none}
@@ -72,6 +74,8 @@ h2{font-weight:600;font-size:20px;line-height:1.3;margin:28px 0 12px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#fff}
 .sl{flex:0 0 100%;scroll-snap-align:start;min-width:0}
 .media svg{display:block;width:100%;height:auto}
+.card.fitted .media{background:#1d2226}
+.card.fitted .media svg{height:var(--mh);width:auto;max-width:100%;margin:0 auto}
 .cmt{display:flex;gap:8px;align-items:flex-start;margin:4px 16px 12px;font-size:14px}
 .cmt .av{width:32px;height:32px;font-size:12px}
 .cmt .bub{background:#f2f2f2;border-radius:0 8px 8px 8px;padding:8px 12px;min-width:0;flex:1;line-height:20px}
@@ -129,7 +133,7 @@ th,td{text-align:left;padding:10px 16px;border-bottom:1px solid var(--line);vert
 th{font-size:12px;font-weight:600;color:var(--muted)}
 tr:last-child td{border-bottom:0}
 .foot-note{color:var(--muted);font-size:12px;margin-top:24px;max-width:80ch}
-body.phone .row{grid-template-columns:minmax(0,390px);justify-content:center}
+body.phone .row{grid-template-columns:minmax(0,min(var(--w,390px),390px));justify-content:center}
 body.phone .note{display:none}
 body.phone .datehead,body.phone .chainstep{max-width:390px;margin-left:auto;margin-right:auto;width:100%}
 @media (max-width:860px){
@@ -475,7 +479,7 @@ function cardHTML(p){
   return `<article class="card" data-by="${p.by.k}">${headHTML(p)}<div class="body ${long?'clamp':''}">${esc(p.text)}${p.tags?`\n\n<span class="tags">${p.tags}</span>`:''}</div>${long?'<button class="more" aria-expanded="false">&hellip;more</button>':''}${mediaHTML(p.media)}${embed}<div class="foot"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11v9H4v-9h3Zm0 0 4-7c1.5 0 2.5 1 2.500 2.500L13 10h5.500a2 2 0 0 1 2 2.400l-1.200 6a2 2 0 0 1-2 1.600H7"/></svg>Like</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-4 4v-4H4V5Z"/><path d="M8 9h8M8 12h5"/></svg>Comment</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h9a2 2 0 0 1 2 2v3M17 16H8a2 2 0 0 1-2-2v-3"/><path d="m15 11 3 3 3-3M9 13l-3-3-3 3"/></svg>Repost</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3 10l7 3 3 7 8-17Z"/><path d="m10 13 4-4"/></svg>Send</span></div>${p.comment?`<div class="cmt"><div class="av ${p.by.k}">${AVS(p.by,24)}</div><div class="bub"><b>${p.by.name}</b><span class="tag">Author</span><br>${p.comment}</div></div>`:''}</article>`;
 }
 function noteHTML(p){const n=p.note;return `<aside class="note"><span class="pl">Note &middot; ${n.pillar}</span><h3>${n.format}</h3><p>${n.why}</p><p><b>How it brings in leads:</b> ${n.lead}</p><p><b>Built on:</b> ${n.src.map(k=>`<a href="${S[k][1]}" target="_blank" rel="noopener">${S[k][0]}</a>`).join('; ')}</p></aside>`}
-function rowHTML(p){return `<div class="row">${cardHTML(p)}${noteHTML(p)}</div>`}
+function rowHTML(p){return `<div class="row post">${cardHTML(p)}${noteHTML(p)}</div>`}
 function planHTML(){const fmt=p=>p.repost?'Repost with comment':(p.note.format.split(',')[0].split('.')[0]);return `<div class="tablewrap"><table><thead><tr><th>Date</th><th>Time</th><th>Account</th><th>Format</th><th>Opening line</th><th>Pillar</th></tr></thead><tbody>${POSTS.map(p=>`<tr><td>${p.date}</td><td>${p.time}</td><td>${p.by.k==='co'?'Company page':'Samuel Ukpong'}</td><td>${fmt(p)}</td><td>${esc(p.text.split('\n')[0])}</td><td>${p.note.pillar}</td></tr>`).join('')}</tbody></table></div>`}
 function leadHTML(){
  const steps=[['A post is seen','Each post is built on a dated event or a named client, so the right people stop on it.'],['An offer is taken','A checklist for the curious. A walkthrough or a reference call for the serious.'],['Details are captured','Three fields on a short page, or a direct message to the CEO. Poll voters are captured automatically.'],['A person replies','Within one working day, by a named owner at Fintellia. Every lead goes on a shared sheet.'],['A conversation starts','A migration walkthrough, or an end-of-day run on the bank\'s own volumes. The demo comes after trust.']];
@@ -487,6 +491,21 @@ function leadHTML(){
 function profHTML(k){const by=k==='co'?CO:MD;const meta=k==='co'?'184 followers':'589 followers';
  const note=k==='md'?'<aside class="note"><span class="pl">Note &middot; Profile</span><h3>Proposed headline</h3><p>The headline shown is our proposed rewrite. Today it reads &ldquo;Tech Strategist | Tech Consultant | Tech Business| Startup Operations&rdquo;, which does not say he leads Fintellia.</p></aside>':'<aside class="note"><span class="pl">Note &middot; Page</span><h3>Company page</h3><p>Posts below appear in the order followers would see them, newest last, so the two weeks read as a sequence.</p></aside>';
  return `<div class="row"><div class="card prof"><div class="ban"></div><div class="pav ${k}">${AVS(by,84)}</div><div class="pin"><div class="pn">${by.name}</div><div class="phd">${by.head}</div><div class="pm">${meta}</div><div class="pb"><span>+ Follow</span><span>Message</span></div></div></div>${note}</div>`}
+function fit(){
+  const feed=document.getElementById('feed');const cards=[...feed.querySelectorAll('.row.post > .card')];
+  cards.forEach(c=>{c.style.removeProperty('--mh');c.classList.remove('fitted')});
+  if(!cards.length||matchMedia('(max-width:860px)').matches){feed.style.removeProperty('--w');return}
+  const avail=innerHeight-document.querySelector('.controls').offsetHeight-50;
+  const cap=document.body.classList.contains('phone')?390:555;let W=cap;
+  for(let k=0;k<4;k++){
+    feed.style.setProperty('--w',W+'px');let best=cap;
+    cards.forEach(c=>{if(c.querySelector('.embed')||c.querySelector('.cmt'))return;const m=c.querySelector(':scope > .media');if(!m)return;const mh=m.offsetHeight;best=Math.min(best,(avail-(c.offsetHeight-mh))/(mh/c.offsetWidth))});
+    const nW=Math.max(340,Math.min(cap,Math.floor(best)));if(Math.abs(nW-W)<2){W=nW;break}W=nW;
+  }
+  feed.style.setProperty('--w',W+'px');
+  cards.forEach(c=>{const m=c.querySelector('.embed .media')||c.querySelector(':scope > .media');if(!m)return;const over=c.offsetHeight-avail;if(over>1){c.style.setProperty('--mh',Math.max(150,m.offsetHeight-over)+'px');c.classList.add('fitted')}});
+}
+let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fit,120)});
 function render(view){
   const f=document.getElementById('feed');let h='';
   if(view==='plan'){h=planHTML()}
@@ -499,7 +518,7 @@ function render(view){
     let last='';if(view==='co'||view==='md')h+=profHTML(view);
     POSTS.filter(p=>view==='all'||p.by.k===view).forEach(p=>{if(p.date!==last){h+=`<div class="row" style="margin-bottom:6px"><div class="datehead">${p.date}</div></div>`;last=p.date}h+=rowHTML(p)});
   }
-  f.innerHTML=h;wire();const lf=document.getElementById('leadForm');if(lf)lf.onsubmit=e=>{e.preventDefault();document.getElementById('lf-out').textContent='This is a preview. The form is not live and nothing was sent.'};
+  f.innerHTML=h;wire();fit();const lf=document.getElementById('leadForm');if(lf)lf.onsubmit=e=>{e.preventDefault();document.getElementById('lf-out').textContent='This is a preview. The form is not live and nothing was sent.'};
 }
 function wire(){
   document.querySelectorAll('.more').forEach(b=>b.onclick=()=>{const body=b.previousElementSibling;const open=body.classList.toggle('clamp')===false;b.textContent=open?'Show less':'…more';b.setAttribute('aria-expanded',open)});
@@ -508,8 +527,9 @@ function wire(){
 let allOpen=false;
 document.getElementById('expandAll').onclick=function(){allOpen=!allOpen;document.querySelectorAll('.more').forEach(b=>{const body=b.previousElementSibling;body.classList.toggle('clamp',!allOpen);b.textContent=allOpen?'Show less':'…more';b.setAttribute('aria-expanded',allOpen)});this.textContent=allOpen?'Collapse all posts':'Expand all posts'};
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-view]').forEach(x=>x.setAttribute('aria-pressed',x===b));allOpen=false;document.getElementById('expandAll').textContent='Expand all posts';render(b.dataset.view)});
-document.querySelectorAll('[data-dev]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-dev]').forEach(x=>x.setAttribute('aria-pressed',x===b));document.body.classList.toggle('phone',b.dataset.dev==='phone')});
+document.querySelectorAll('[data-dev]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-dev]').forEach(x=>x.setAttribute('aria-pressed',x===b));document.body.classList.toggle('phone',b.dataset.dev==='phone');fit()});
 render('all');
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
 </script>
 </body>
 </html>
