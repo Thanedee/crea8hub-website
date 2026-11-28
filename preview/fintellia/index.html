@@ -152,7 +152,7 @@ body.phone .datehead,body.phone .chainstep{max-width:390px;margin-left:auto;marg
 
 <div class="wrap">
   <h1>How two weeks of Fintellia on LinkedIn would look</h1>
-  <p class="lede">Eight posts: five from the company page and three written for Samuel Ukpong, who also reposts two company posts with a comment of his own. Each post sits beside the research it is built on and how it brings in leads.</p>
+  <p class="lede">Eight posts: five from the company page and three written for Samuel Ukpong, who also reposts two company posts with a comment of his own. Beside each post you will find the research behind it and how it brings in leads.</p>
 
   <div class="controls">
     <div class="seg" role="group" aria-label="Choose a view">
@@ -306,7 +306,7 @@ If you run a microfinance bank or a licensed fintech, there are five questions w
 Udara360 can run on Fintellia's cloud or inside your own cloud environment, so the hosting decision stays with the bank.
 
 We have put the five questions on a one-page checklist your IT lead can take to any vendor. The link is in the first comment.`,
- comment:'Get the one-page checklist (PDF): fintellia.com/january-checklist',
+ comment:'Here is the one-page checklist to take to your vendor: fintellia.com/january-checklist',
  tags:'#CoreBanking #MicrofinanceBanks #Udara360',
  media:deck(c1Slides),
  note:{pillar:'Regulation made practical',format:'Carousel, 7 slides',lead:'Anyone who wants the checklist follows the link in the first comment and fills in three things: their name, their institution, and a work email or WhatsApp number.',
@@ -338,7 +338,7 @@ Three practices take most of the danger out of a switch:
 
 Any vendor who is relaxed about these three has probably never had a bad cutover.`,
  tags:'#CoreBanking #Migration #Fintech',
- comment:'Our implementation team walks banks through how we stage a migration, in 30 minutes. Send this page a message to book one.',commentBy:CO,
+ comment:'If your bank is weighing a switch, our implementation team can walk you through how we stage a migration. It takes 30 minutes. Message this page and we will set it up.',commentBy:CO,
  media:{type:'single',html:M1CARD},
  note:{pillar:'Migration without the fear',format:'Quote card with about 190 words of text',lead:'Samuel\'s post is his view and nothing more. The invitation to a 30-minute migration walkthrough comes from the company page in the comments, so requests land in the page inbox for whoever handles sales.',
   why:'A failed migration is the thing a bank\'s board dreads most, and Nigeria has seen it happen recently. Samuel speaks to that worry first and leaves Udara360 out of the post completely, so it reads like experience talking.',
@@ -354,7 +354,7 @@ The second point deserves a closer look. Every lender approves loans a little di
 Udara360's maker-checker approvals are configured layer by layer to match your own process.
 
 The full story is in the first comment. If you would like to speak to a bank already running on Udara360, tell us and we will arrange it.`,
- comment:'Read the Cedrus story: fintellia.com/customers/cedrus',
+ comment:'You can read the full Cedrus story here: fintellia.com/customers/cedrus',
  tags:'#Udara360 #CoreBanking #CustomerStory',
  media:{type:'single',html:C2CARD},
  note:{pillar:'Proof',format:'Client card with a first comment linking to the case study',lead:'Serious buyers can read the full case study, and we can see how many do. They can also ask to speak with an existing client.',
@@ -391,7 +391,7 @@ If you would like to see those numbers on Udara360's executive dashboard, we can
 
 Regulators are looking harder at this sector, and I think that is healthy for the banks that are well run. An institution that can show its numbers on any given morning has little to fear from scrutiny.
 
-Our team's breakdown is below.`,
+Our team has broken it down in the post below.`,
  note:{pillar:'Regulation made practical',format:'Repost with comment',lead:'Nothing is asked for here. The repost is there to carry the carousel further.',
   why:'This is the second time the page posts and Samuel backs it up. Here he takes a clear position on regulation, one that well-run banks will agree with.',
   src:['tp46'],
@@ -475,14 +475,14 @@ function noteHTML(p){const n=p.note;return `<aside class="note"><span class="pl"
 function rowHTML(p){return `<div class="row post">${cardHTML(p)}${noteHTML(p)}</div>`}
 function planHTML(){const fmt=p=>p.repost?'Repost with comment':(p.note.format.split(',')[0].split('.')[0]);return `<div class="tablewrap"><table><thead><tr><th>Date</th><th>Time</th><th>Account</th><th>Format</th><th>Opening line</th><th>Pillar</th></tr></thead><tbody>${POSTS.map(p=>`<tr><td>${p.date}</td><td>${p.time}</td><td>${p.by.k==='co'?'Company page':'Samuel Ukpong'}</td><td>${fmt(p)}</td><td>${esc(p.text.split('\n')[0])}</td><td>${p.note.pillar}</td></tr>`).join('')}</tbody></table></div>`}
 function leadHTML(){
- const steps=[['A post is seen','Each post is built on a dated event or a named client, so the right people stop on it.'],['An offer is taken','A checklist for the curious. A walkthrough or a reference call for the serious.'],['Details are captured','Three fields on a short page, or a message to the company page. Poll voters are captured automatically.'],['A person replies','Within one working day, by a named owner at Fintellia. Every lead goes on a shared sheet.'],['A conversation starts','A migration walkthrough, or an end-of-day run on the bank\'s own volumes. The demo comes after trust.']];
+ const steps=[['The right person sees a post','Every post starts from a dated event or a named client, so the people it is meant for stop and read.'],['They take up an offer','Someone who is only curious can get the checklist. Someone closer to a decision can ask for a walkthrough or a call with an existing client.'],['They leave their details','They fill in three fields on a short page, or message the company page. With the poll, LinkedIn already shows who voted.'],['Someone replies','A named person at Fintellia replies within one working day, and every lead goes on a shared sheet.'],['A conversation starts','That might be a migration walkthrough, or an end-of-day run on the bank\'s own volumes. The demo comes once there is some trust.']];
  const offers=[['Curious, not yet buying','The one-page checklist for 1 January','30 Nov carousel and CEO repost, 10 Dec CEO post'],['Thinking about a switch','A 30-minute migration walkthrough for their team','Company page comment under the 1 Dec CEO post'],['Thinking about a switch','A 20-minute walkthrough of the executive dashboard','7 Dec carousel'],['Checking Fintellia out','The Cedrus case study and a call with an existing client','2 Dec client post'],['Ready to compare','Their own end-of-day time, from their daily transaction count','9 Dec post'],['Anyone who votes','A personal follow-up on the worry they chose','3 Dec poll']];
  return `<h2>From a post to a conversation</h2><div class="path">${steps.map((s,i)=>`<div class="step"><i>${i+1}</i><b>${s[0]}</b>${s[1]}</div>`).join('')}</div>
- <h2>The first offer: a one-page checklist</h2><div class="two"><div class="card"><div class="media">${CHECKLIST}</div></div><div><form class="form" id="leadForm"><b style="font-family:Sora,Arial,sans-serif;font-size:17px">Get the 1 January checklist</b><p style="margin:6px 0 0;color:var(--muted);font-size:14px">One page. Five questions to put to your core banking vendor before the CBN deadline.</p><label for="lf-name">Your name</label><input id="lf-name" autocomplete="off"><label for="lf-inst">Institution</label><input id="lf-inst" autocomplete="off"><label for="lf-contact">Work email or WhatsApp number</label><input id="lf-contact" autocomplete="off"><button type="submit">Send me the checklist</button><output id="lf-out"></output></form><p class="foot-note" style="margin-top:14px">This is how the request page on fintellia.com would look. Three fields keep it quick; the reply comes from a named person at Fintellia within one working day.</p></div></div>
+ <h2>The first offer: a one-page checklist</h2><div class="two"><div class="card"><div class="media">${CHECKLIST}</div></div><div><form class="form" id="leadForm"><b style="font-family:Sora,Arial,sans-serif;font-size:17px">Get the 1 January checklist</b><p style="margin:6px 0 0;color:var(--muted);font-size:14px">One page. Five questions to put to your core banking vendor before the CBN deadline.</p><label for="lf-name">Your name</label><input id="lf-name" autocomplete="off"><label for="lf-inst">Institution</label><input id="lf-inst" autocomplete="off"><label for="lf-contact">Work email or WhatsApp number</label><input id="lf-contact" autocomplete="off"><button type="submit">Send me the checklist</button><output id="lf-out"></output></form><p class="foot-note" style="margin-top:14px">This is how the request page on fintellia.com would look. We kept it to three fields so it takes seconds, and a named person at Fintellia replies within one working day.</p></div></div>
  <h2>An offer for each kind of reader</h2><div class="tablewrap"><table><thead><tr><th>Reader</th><th>What we offer</th><th>Where it appears</th></tr></thead><tbody>${offers.map(o=>`<tr><td>${o[0]}</td><td>${o[1]}</td><td>${o[2]}</td></tr>`).join('')}</tbody></table></div>
- <h2>What we will count</h2><div class="tablewrap"><table><thead><tr><th>Measure</th><th>Where it comes from</th></tr></thead><tbody><tr><td>Checklist requests</td><td>The request page, with a tracked link per post</td></tr><tr><td>Messages to the company page</td><td>The page inbox, logged on the lead sheet</td></tr><tr><td>Poll voters contacted</td><td>LinkedIn's voter list</td></tr><tr><td>Walkthroughs and reference calls booked</td><td>The lead sheet</td></tr><tr><td>Demo requests that name LinkedIn</td><td>Fintellia's demo form</td></tr></tbody></table></div><p class="foot-note">None of these is tracked today, so the first two weeks set the baseline. No target is promised.</p>`}
+ <h2>What we will count</h2><div class="tablewrap"><table><thead><tr><th>Measure</th><th>Where it comes from</th></tr></thead><tbody><tr><td>Checklist requests</td><td>The request page, with a tracked link per post</td></tr><tr><td>Messages to the company page</td><td>The page inbox, logged on the lead sheet</td></tr><tr><td>Poll voters contacted</td><td>LinkedIn's voter list</td></tr><tr><td>Walkthroughs and reference calls booked</td><td>The lead sheet</td></tr><tr><td>Demo requests that name LinkedIn</td><td>Fintellia's demo form</td></tr></tbody></table></div><p class="foot-note">Fintellia does not track any of these today, so the first two weeks will give us a baseline. We are not promising a target.</p>`}
 function profHTML(k){const by=k==='co'?CO:MD;const meta=k==='co'?'184 followers':'589 followers';
- const note=k==='md'?'<aside class="note"><span class="pl">Note &middot; Profile</span><h3>Proposed headline</h3><p>The headline shown is our proposed rewrite. Today it reads &ldquo;Tech Strategist | Tech Consultant | Tech Business| Startup Operations&rdquo;, which does not say he leads Fintellia.</p></aside>':'<aside class="note"><span class="pl">Note &middot; Page</span><h3>Company page</h3><p>Posts below appear in the order followers would see them, newest last, so the two weeks read as a sequence.</p></aside>';
+ const note=k==='md'?'<aside class="note"><span class="pl">Note &middot; Profile</span><h3>Proposed headline</h3><p>We have suggested a new headline for Samuel. His current one reads &ldquo;Tech Strategist | Tech Consultant | Tech Business| Startup Operations&rdquo;, and nothing in it tells a visitor he leads Fintellia.</p></aside>':'<aside class="note"><span class="pl">Note &middot; Page</span><h3>Company page</h3><p>The posts below run in the order followers would see them, oldest first, so you can read the two weeks as one story.</p></aside>';
  return `<div class="row"><div class="card prof"><div class="ban"></div><div class="pav ${k}">${AVS(by,84)}</div><div class="pin"><div class="pn">${by.name}</div><div class="phd">${by.head}</div><div class="pm">${meta}</div><div class="pb"><span>+ Follow</span><span>Message</span></div></div></div>${note}</div>`}
 function fit(){}
 function render(view){
