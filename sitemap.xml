@@ -108,10 +108,17 @@
   </url>
   <url>
     <loc>https://www.crea8hub.com/blog/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.crea8hub.com/blog/og.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.crea8hub.com/blog/how-to-choose-social-media-agency-lagos/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.crea8hub.com/blog/how-to-choose-social-media-agency-lagos/og.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.crea8hub.com/blog/nigeria-marketing-statistics-2026/</loc>
