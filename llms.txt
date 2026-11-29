@@ -14,14 +14,17 @@ Contact: info@crea8hub.com · +234 806 059 9741 · Lagos, Nigeria
 - [Digital skills training in Nigeria](https://www.crea8hub.com/digital-skills-training/): practical training in web design, social media, content creation and digital marketing
 
 ## Free tools
-- [All free marketing tools](https://www.crea8hub.com/apps/)
+- [Crea8Hub Lab: all free marketing tools](https://www.crea8hub.com/apps/)
 - [ARCON approval guide](https://www.crea8hub.com/apps/arcon-approval-guide/)
 - [Brand health check](https://www.crea8hub.com/apps/brand-health-check/)
 - [Naira ad budget calculator](https://www.crea8hub.com/apps/budget-calculator/)
 - [Nigeria marketing calendar](https://www.crea8hub.com/apps/campaign-calendar/)
 - [30-day content plan generator](https://www.crea8hub.com/apps/content-plan-generator/)
 - [Social media image sizes and resizer](https://www.crea8hub.com/apps/social-media-image-sizes/)
-- [WhatsApp link generator](https://www.crea8hub.com/apps/whatsapp-link-generator/)
+- [QR code generator](https://www.crea8hub.com/apps/qr-code-generator/): QR codes for websites, WhatsApp, Wi-Fi, email and phone
+- [Marketing brief builder](https://www.crea8hub.com/apps/marketing-brief-builder/): a one-page marketing brief to download or send
+- [Influencer rate checker](https://www.crea8hub.com/apps/influencer-rate-checker/): naira rate ranges for Nigerian creators
+- [Brand kit builder](https://www.crea8hub.com/apps/brand-kit-builder/): a one-page brand guide with colour contrast checks
 
 ## Resources
 - [Blog](https://www.crea8hub.com/blog/)
