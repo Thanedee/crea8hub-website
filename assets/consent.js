@@ -1,6 +1,7 @@
 /* Crea8Hub cookie consent.
-   Analytics only loads after the visitor accepts. The choice is stored in this browser
-   and can be changed at any time from the "Cookie settings" link in the footer. */
+   Analytics runs unless the visitor declines. The banner shows until they choose; the choice
+   is stored in this browser and can be changed at any time from the "Cookie settings" link
+   in the footer. Declining switches analytics off and removes its cookies. */
 (function () {
   var KEY = 'c8-consent';
   var GA = 'G-7112L7QDDS';
@@ -68,8 +69,8 @@
     box.setAttribute('aria-labelledby', 'c8c-title');
     box.innerHTML =
       '<h2 id="c8c-title">Cookies on this site</h2>' +
-      '<p>We would like to use analytics cookies to see which pages people find useful, so we can improve the site. ' +
-      'They stay off unless you accept. <a href="/privacy-policy/#s3">Read our privacy policy</a>.</p>' +
+      '<p>We use analytics cookies to see which pages people find useful, so we can improve the site. ' +
+      'You can accept them or turn them off. <a href="/privacy-policy/#s3">Read our privacy policy</a>.</p>' +
       '<div class="c8c-btns"><button type="button" class="c8c-yes">Accept</button>' +
       '<button type="button" class="c8c-no">Decline</button></div>';
     document.body.appendChild(box);
@@ -113,9 +114,13 @@
     addStyle();
     addSettingsLink();
     var c = getChoice();
-    if (c === 'granted') loadAnalytics();
-    else if (c === 'denied') clearAnalyticsCookies();
-    else show();
+    if (c === 'denied') {
+      window['ga-disable-' + GA] = true;
+      clearAnalyticsCookies();
+    } else {
+      loadAnalytics();
+      if (c !== 'granted') show();
+    }
     document.querySelectorAll('[data-cookie-settings]').forEach(function (el) {
       el.addEventListener('click', function (e) { e.preventDefault(); show(); });
     });
