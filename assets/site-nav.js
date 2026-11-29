@@ -29,3 +29,4 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeAll(); setMenu(false); } });
   window.addEventListener('resize', function () { if (window.innerWidth > 960) setMenu(false); });
 })();
+(function(){if(document.querySelector('script[src*="lets-talk.js"]'))return;var s=document.createElement('script');s.src='/assets/lets-talk.js';s.defer=true;document.head.appendChild(s)})();
