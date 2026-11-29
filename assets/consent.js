@@ -81,6 +81,7 @@
     box.querySelector('.c8c-no').onclick = function () {
       var was = getChoice();
       setChoice('denied');
+      window['ga-disable-' + GA] = true;
       box.hidden = true;
       clearAnalyticsCookies();
       if (was === 'granted' || loaded) location.reload();
@@ -113,7 +114,8 @@
     addSettingsLink();
     var c = getChoice();
     if (c === 'granted') loadAnalytics();
-    else if (c !== 'denied') show();
+    else if (c === 'denied') clearAnalyticsCookies();
+    else show();
     document.querySelectorAll('[data-cookie-settings]').forEach(function (el) {
       el.addEventListener('click', function (e) { e.preventDefault(); show(); });
     });
