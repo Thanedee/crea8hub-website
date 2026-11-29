@@ -6,6 +6,7 @@
   var MAIL='info@crea8hub.com';
   var BOOK='https://crea8hub.zohobookings.com/5011971000000037010';
   var SERVICES=['Social media marketing','Branding','Video production','Google & Meta ads','Influencer marketing','Fintech marketing','Digital skills training'];
+  var JOBS=['An internship','A role when one opens','Freelance work'];
   var STAGES=['We’d like to get to know you first','We have a few ideas','We have a clear brief'];
 
   var css='\
@@ -21,14 +22,14 @@
 .lt-back svg{width:18px;height:18px}\
 .lt-k{font-family:Raleway,Arial,sans-serif;font-weight:700;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#84c226;margin:0 0 14px}\
 .lt h2{font-family:Raleway,Arial,sans-serif;font-weight:800;font-size:clamp(32px,5.4vw,56px);line-height:1.02;letter-spacing:-.02em;margin:0 0 34px;color:#fff}\
-.lt-doors{display:grid;grid-template-columns:1fr 1fr;gap:14px}\
-.lt-door{position:relative;text-align:left;background:#121212;border:1px solid rgba(255,255,255,.14);color:#fff;padding:22px 74px 26px 22px;cursor:pointer;font:inherit;min-height:150px}\
+.lt-doors{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}\
+.lt-door{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;background:#121212;border:1px solid rgba(255,255,255,.14);color:#fff;padding:22px 70px 26px 22px;cursor:pointer;font:inherit;min-height:150px}\
 .lt-door:hover,.lt-door:focus-visible{border-color:#84c226;outline:0}\
 .lt-door small{display:block;font-family:Raleway,Arial,sans-serif;font-weight:700;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#84c226;margin-bottom:16px}\
 .lt-door b{display:block;font-family:Raleway,Arial,sans-serif;font-weight:700;font-size:22px;line-height:1.2}\
 .lt-door i{position:absolute;right:20px;top:20px;width:40px;height:40px;border-radius:50%;background:#84c226;color:#000;display:flex;align-items:center;justify-content:center;font-style:normal}\
 .lt-door i svg{width:16px;height:16px}\
-.lt-hi{grid-column:1/-1;cursor:default;padding-right:22px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px}\
+.lt-hi{grid-column:1/-1;cursor:default;padding-right:22px;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px}\
 .lt-hi:hover{border-color:rgba(255,255,255,.14)}\
 .lt-chips{display:flex;flex-wrap:wrap;gap:10px}\
 .lt-chip{display:block;background:#fff;color:#000;text-decoration:none;padding:10px 14px;font-family:Raleway,Arial,sans-serif;font-weight:700;font-size:13px;line-height:1.3}\
@@ -101,7 +102,8 @@
     inner.innerHTML='<p class="lt-k">Let’s talk</p><h2>Hello. Good to meet you.</h2>'+
     '<div class="lt-doors">'+
       '<button class="lt-door" type="button" data-go="work"><small>Projects</small><b>I’d like to work with Crea8Hub.</b><i>'+ARROW+'</i></button>'+
-      '<button class="lt-door" type="button" data-go="train"><small>Training</small><b>I want to learn digital marketing.</b><i>'+ARROW+'</i></button>'+
+      '<button class="lt-door" type="button" data-go="train"><small>Training</small><b>I want to learn digital skills.</b><i>'+ARROW+'</i></button>'+
+      '<button class="lt-door" type="button" data-go="join"><small>Careers</small><b>I’d like to be a Crea8or.</b><i>'+ARROW+'</i></button>'+
       '<div class="lt-door lt-hi"><div><small>Anything else</small><b>Just saying hi.</b></div><div class="lt-chips">'+
         '<a class="lt-chip" href="mailto:'+MAIL+'"><span>Email</span>'+MAIL+'</a>'+
         '<a class="lt-chip" href="https://wa.me/'+WA+'" target="_blank" rel="noopener"><span>WhatsApp</span>+234 806 059 9741</a>'+
@@ -116,11 +118,16 @@
   function inp(id,type,ph,req,ac){return{id:id,html:'<input id="'+id+'" name="'+id+'" type="'+type+'" placeholder="'+ph+'"'+(req?' required':'')+(ac?' autocomplete="'+ac+'"':'')+'>'}}
 
   function form(mode){
-    var work=mode==='work',n=0,num=function(){n++;return(n<10?'0':'')+n};
+    var work=mode==='work',join=mode==='join',n=0,num=function(){n++;return(n<10?'0':'')+n};
     var h='<button class="lt-back" type="button" aria-label="Back">'+UP+'</button><form class="lt-form" novalidate>';
     if(work){
       h+='<div class="lt-row lt-stage"><div class="lt-n">'+num()+'</div><fieldset style="border:0;margin:0;padding:0;min-width:0"><legend class="lt-l">Where are you with the project?</legend><div class="lt-track">'+
         STAGES.map(function(s,i){return '<label><input type="radio" name="stage" value="'+esc(s)+'"'+(i===0?' checked':'')+'>'+s+'</label>'}).join('')+
+      '</div></fieldset></div>';
+    }else if(join){
+      h+='<p class="lt-k">Careers</p><h2 style="margin-bottom:28px">Join the Crea8ors.</h2>'+
+      '<div class="lt-row lt-stage"><div class="lt-n">'+num()+'</div><fieldset style="border:0;margin:0;padding:0;min-width:0"><legend class="lt-l">What are you looking for?</legend><div class="lt-track">'+
+        JOBS.map(function(s,i){return '<label><input type="radio" name="stage" value="'+esc(s)+'"'+(i===0?' checked':'')+'>'+s+'</label>'}).join('')+
       '</div></fieldset></div>';
     }else{
       h+='<p class="lt-k">Training</p><h2 style="margin-bottom:28px">Tell us what you’d like to learn.</h2>';
@@ -129,7 +136,8 @@
     h+=row(num(),'Email<em>*</em>',inp('lt-email','email','you@company.com',1,'email'));
     h+=row(num(),'WhatsApp number<span>So we can reply where you are.</span>',inp('lt-phone','tel','0803 000 0000',0,'tel'));
     if(work)h+=row(num(),'Company<em>*</em>',inp('lt-company','text','Company or brand',1,'organization'));
-    h+=row(num(),work?'Tell us about it<span>As much or as little as you like.</span>':'What would you like to learn?<span>A skill, a course, or training for your team.</span>',{id:'lt-note',html:'<textarea id="lt-note" name="lt-note" placeholder="Write here"></textarea>'});
+    if(join)h+=row(num(),'Link to your work<em>*</em><span>Portfolio, CV, showreel or a Google Drive folder.</span>',inp('lt-link','url','https://',1,'url'));
+    h+=row(num(),work?'Tell us about it<span>As much or as little as you like.</span>':join?'Tell us about you<span>What you do, what you want to learn, and when you could start.</span>':'What would you like to learn?<span>A skill, a course, or training for your team.</span>',{id:'lt-note',html:'<textarea id="lt-note" name="lt-note" placeholder="Write here"></textarea>'});
     if(work){
       h+=row(num(),'Link to a brief<span>Optional. A Google Drive, Dropbox or website link.</span>',inp('lt-link','url','https://',0,'url'));
       h+='<div class="lt-row"><div class="lt-n">'+num()+'</div><div class="lt-l" id="lt-svc-l">What do you need?<span>Tick any that apply.</span></div><div class="lt-svc" role="group" aria-labelledby="lt-svc-l">'+
@@ -160,15 +168,16 @@
     if(!d.name)missing.push('your name');
     if(via==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email))missing.push('a valid email');
     if(work&&!d.company)missing.push('your company');
-    if(missing.length){err.textContent='Please add '+(missing.length>1?missing.slice(0,-1).join(', ')+' and '+missing[missing.length-1]:missing[0])+'.';var bad=fm.querySelector(!d.name?'#lt-name':(via==='email'&&missing.indexOf('a valid email')>-1)?'#lt-email':'#lt-company');bad&&bad.focus();return}
-    var topic=work?'Project enquiry':'Training enquiry';
+    if(mode==='join'&&!d.link)missing.push('a link to your work');
+    if(missing.length){err.textContent='Please add '+(missing.length>1?missing.slice(0,-1).join(', ')+' and '+missing[missing.length-1]:missing[0])+'.';var bad=fm.querySelector(!d.name?'#lt-name':(via==='email'&&missing.indexOf('a valid email')>-1)?'#lt-email':(work?'#lt-company':'#lt-link'));bad&&bad.focus();return}
+    var topic=work?'Project enquiry':mode==='join'?'Careers application':'Training enquiry';
     var lines=[topic,'Name: '+d.name];
     if(d.company)lines.push('Company: '+d.company);
     if(d.email)lines.push('Email: '+d.email);
     if(d.phone)lines.push('WhatsApp: '+d.phone);
-    if(d.stage)lines.push('Stage: '+d.stage);
+    if(d.stage)lines.push((mode==='join'?'Looking for: ':'Stage: ')+d.stage);
     if(d.services)lines.push('Needs: '+d.services);
-    if(d.link)lines.push('Brief: '+d.link);
+    if(d.link)lines.push((mode==='join'?'Work: ':'Brief: ')+d.link);
     if(d.note)lines.push('','Message:',d.note);
     track(via,mode);
     if(via==='whatsapp'){
@@ -179,7 +188,7 @@
     var btns=fm.querySelectorAll('.lt-btn');[].forEach.call(btns,function(b){b.disabled=true});
     var sb=fm.querySelector('[data-via=email]');var old=sb.textContent;sb.textContent='Sending…';
     var body={access_key:KEY,subject:topic+' from '+d.name+(d.company?' ('+d.company+')':''),from_name:'Crea8Hub website',replyto:d.email,
-      'Enquiry type':topic,'Name':d.name,'Email':d.email,'WhatsApp':d.phone||'-','Company':d.company||'-','Stage':d.stage||'-','Needs':d.services||'-','Brief link':d.link||'-','Message':d.note||'-','Page':location.href,botcheck:false};
+      'Enquiry type':topic,'Name':d.name,'Email':d.email,'WhatsApp':d.phone||'-','Company':d.company||'-','Stage':d.stage||'-','Needs':d.services||'-','Link':d.link||'-','Message':d.note||'-','Page':location.href,botcheck:false};
     fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(body)})
       .then(function(r){return r.json().then(function(j){if(!r.ok||!j.success)throw new Error(j.message||'fail');return j})})
       .then(function(){done(d.name,'email')})
@@ -197,24 +206,24 @@
 
   function track(via,mode){try{if(window.gtag)window.gtag('event','generate_lead',{method:via,lead_type:mode})}catch(e){}}
 
-  function open(e){
-    if(e){e.preventDefault()}
+  function open(e,mode){
+    if(e&&e.preventDefault){e.preventDefault()}
     if(!root)build();
     lastFocus=document.activeElement;
-    doors();root.classList.add('on');document.documentElement.style.overflow='hidden';
-    root.querySelector('.lt-door').focus();
+    root.classList.add('on');document.documentElement.style.overflow='hidden';
+    if(mode==='work'||mode==='join'||mode==='train')form(mode);else doors();
   }
   function close(){
     if(!root)return;root.classList.remove('on');document.documentElement.style.overflow='';
-    if(location.hash==='#talk')history.replaceState(null,'',location.pathname+location.search);
+    if(/^#talk/.test(location.hash))history.replaceState(null,'',location.pathname+location.search);
     lastFocus&&lastFocus.focus&&lastFocus.focus();
   }
 
   document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('.sn-cta,[data-talk],a[href="#talk"],a[href="/#talk"]');
-    if(a)open(e);
+    var a=e.target.closest&&e.target.closest('.sn-cta,[data-talk],a[href^="#talk"],a[href^="/#talk"]');
+    if(a)open(e,a.getAttribute('data-talk')||(/#talk-(\w+)/.exec(a.getAttribute('href')||'')||[])[1]);
   });
-  function hash(){if(location.hash==='#talk')open()}
+  function hash(){var m=/^#talk(?:-(\w+))?$/.exec(location.hash);if(m)open(null,m[1])}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',hash);else hash();
   window.addEventListener('hashchange',hash);
   window.c8talk={open:open,close:close};

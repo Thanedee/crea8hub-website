@@ -30,3 +30,4 @@
   window.addEventListener('resize', function () { if (window.innerWidth > 960) setMenu(false); });
 })();
 (function(){if(document.querySelector('script[src*="lets-talk.js"]'))return;var s=document.createElement('script');s.src='/assets/lets-talk.js';s.defer=true;document.head.appendChild(s)})();
+(function(){if(document.querySelector('footer a[href="/careers/"]'))return;var p=document.querySelector('footer a[href="/privacy-policy/"]');if(!p)return;var a=document.createElement('a');a.href='/careers/';a.textContent='Careers';p.parentNode.insertBefore(a,p);p.parentNode.insertBefore(document.createTextNode(' \u00b7 '),p)})();
