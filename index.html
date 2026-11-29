@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7112L7QDDS"></script>
+<script src="/assets/consent.js" defer></script>
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 gtag('js',new Date());gtag('config','G-7112L7QDDS');
 (function(){
 function ev(n,p){try{gtag('event',n,p||{});}catch(e){}}
@@ -82,16 +83,14 @@ var m=location.pathname.match(/^\/apps\/([^\/]+)\//);if(m){var used=false;var u=
     }
    ],
    "knowsAbout": [
-    "Brand strategy",
-    "Marketing strategy",
-    "Social media management",
-    "Content strategy",
-    "Content production",
-    "Creative campaigns",
-    "Performance marketing",
+    "Social media marketing",
+    "Branding",
+    "Video production",
+    "Google and Meta advertising",
     "Influencer marketing",
-    "Brand communications",
-    "Growth consulting"
+    "Fintech marketing",
+    "Digital skills training",
+    "ARCON advert approval"
    ],
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -101,70 +100,56 @@ var m=location.pathname.match(/^\/apps\/([^\/]+)\//);if(m){var used=false;var u=
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Brand Strategy"
+       "name": "Social Media Marketing",
+       "url": "https://www.crea8hub.com/social-media-marketing-agency-lagos/"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Marketing Strategy"
+       "name": "Branding",
+       "url": "https://www.crea8hub.com/branding-agency-lagos/"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Social Media Management"
+       "name": "Video Production",
+       "url": "https://www.crea8hub.com/video-production-company-lagos/"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Content Strategy"
+       "name": "Google & Meta Ads",
+       "url": "https://www.crea8hub.com/digital-advertising-agency-lagos/"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Content Production"
+       "name": "Influencer Marketing",
+       "url": "https://www.crea8hub.com/influencer-marketing-agency-nigeria/"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Creative Campaigns"
+       "name": "Fintech & Financial Services Marketing",
+       "url": "https://www.crea8hub.com/fintech-marketing-agency-nigeria/"
       }
      },
      {
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Performance Marketing"
-      }
-     },
-     {
-      "@type": "Offer",
-      "itemOffered": {
-       "@type": "Service",
-       "name": "Influencer Marketing"
-      }
-     },
-     {
-      "@type": "Offer",
-      "itemOffered": {
-       "@type": "Service",
-       "name": "Brand Communications"
-      }
-     },
-     {
-      "@type": "Offer",
-      "itemOffered": {
-       "@type": "Service",
-       "name": "Growth Consulting"
+       "name": "Digital Skills Training",
+       "url": "https://www.crea8hub.com/digital-skills-training/"
       }
      }
     ]
@@ -175,6 +160,10 @@ var m=location.pathname.match(/^\/apps\/([^\/]+)\//);if(m){var used=false;var u=
     "https://x.com/crea8hub",
     "https://www.linkedin.com/company/crea8hub",
     "https://www.facebook.com/profile.php?id=1580459605140226"
+   ],
+   "alternateName": [
+    "Crea8 Hub",
+    "Crea8hub"
    ]
   },
   {
@@ -449,7 +438,7 @@ a.t:hover{color:var(--green)}
 /* ---------- clients ---------- */
 .clients .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,60px);align-items:center;padding:clamp(24px,4vw,44px) 0 clamp(46px,6vw,80px)}
 .clients h2{font-size:clamp(28px,3.9vw,48px);font-weight:800;text-transform:uppercase;line-height:1.12}
-.logos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px);margin-top:36px;align-items:center}
+.logos{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,26px);margin-top:36px;align-items:center}
 .logos img{
   width:100%;max-height:62px;object-fit:contain;filter:grayscale(1);opacity:.75;
   transition:filter .3s ease,opacity .3s ease,transform .3s ease;mix-blend-mode:multiply;
@@ -514,10 +503,7 @@ footer a:hover{color:var(--green)}
 <section class="hero" id="top">
   <div class="wrap">
     <div class="hero-copy reveal">
-      <img class="hero-logo" src="assets/logo.png" alt="Crea8Hub logo">
-      <hr class="hr thin" style="margin:0 0 24px">
-      <h1>Ideas That Move<br><span class="green">Businesses Forward</span></h1>
-      <p class="tag">Digital Marketing &amp; Branding<br>Agency in Lagos, Nigeria</p>
+      <h1>Ideas That Move<br><span class="green">Businesses Forward</span><span class="tag" style="display:block">Digital Marketing &amp; Branding<br>Agency in Lagos, Nigeria</span></h1>
       <p style="margin-top:34px"><a href="#contact" class="btn">Start a Project</a></p>
     </div>
     <div class="hero-img reveal"><img src="assets/hero.webp" alt="Portrait of a woman covered in bright colour powder, Crea8Hub creative" fetchpriority="high"></div>
@@ -527,10 +513,10 @@ footer a:hover{color:var(--green)}
 <!-- 02 WHO WE ARE -->
 <section class="who" id="who">
   <div class="wrap">
-    <div class="eyebrow"><span class="num">02</span><span class="rule"></span><span class="eyebrow-label">Who We Are</span></div>
+    <div class="eyebrow"><span class="num">01</span><span class="rule"></span><span class="eyebrow-label">Who We Are</span></div>
     <div class="grid">
       <div class="reveal">
-        <h2>We don't just<br>market brands.<br><span class="green">We build growth.</span></h2>
+        <h2>Strategy, creative<br>and media,<br><span class="green">under one roof.</span></h2>
         <hr class="hr thin">
         <p class="lead">We are a digital marketing and growth agency built for ambitious businesses that want more than visibility.</p>
         <div class="about-copy">
@@ -550,85 +536,35 @@ footer a:hover{color:var(--green)}
   </div>
 </section>
 
-<!-- 05 WHAT WE DO -->
-<section class="dark" id="do">
-  <div class="wrap">
-    <div class="eyebrow"><span class="num">05</span><span class="rule"></span><span class="eyebrow-label">What We Do</span></div>
-    <div class="cards">
-      <article class="card reveal"><span class="n">01</span><div class="icon"><img src="assets/ic_strategy.png" alt=""></div><h3>Strategy</h3><p>Brand, marketing and growth strategy.</p></article>
-      <article class="card reveal"><span class="n">02</span><div class="icon"><img src="assets/ic_creative.png" alt=""></div><h3>Creative</h3><p>Campaigns, design, brand storytelling.</p></article>
-      <article class="card reveal"><span class="n">03</span><div class="icon"><img src="assets/ic_content.png" alt=""></div><h3>Content</h3><p>Social media and content that connects.</p></article>
-      <article class="card reveal"><span class="n">04</span><div class="icon"><img src="assets/ic_digital.png" alt=""></div><h3>Digital</h3><p>Performance marketing and digital campaigns.</p></article>
-      <article class="card reveal"><span class="n">05</span><div class="icon"><img src="assets/ic_growth.png" alt=""></div><h3>Growth</h3><p>Ideas and solutions that move business forward.</p></article>
-    </div>
-    <div class="execution">
-      <div class="reveal">
-        <h2>Strategy<br>meets<br><span class="green">Execution.</span></h2>
-        <hr class="hr">
-      </div>
-      <div class="chess reveal"><img src="assets/chess.jpg" alt="Chess board with a green king, representing marketing strategy" loading="lazy"></div>
-    </div>
-  </div>
-</section>
-
-<!-- 06 OUR SERVICES -->
 <section class="services" id="services">
   <div class="wrap" style="max-width:none;padding:0">
     <div class="split">
       <div class="list-col" style="padding-left:max(var(--pad),calc((100vw - var(--maxw))/2 + var(--pad)))">
-        <div class="eyebrow"><span class="num">06</span><span class="rule"></span><span class="eyebrow-label">Our Services</span></div>
+        <div class="eyebrow"><span class="num">02</span><span class="rule"></span><span class="eyebrow-label">Our Services</span></div>
         <h2 style="margin-top:26px">Our<br><span class="green">Services</span></h2>
         <div class="reveal">
-          <div class="svc"><span class="n">01</span><a class="t" href="/branding-agency-lagos/">Brand Strategy <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">02</span><a class="t" href="/branding-agency-lagos/">Marketing Strategy <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">03</span><a class="t" href="/social-media-marketing-agency-lagos/">Social Media Management <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">04</span><a class="t" href="/social-media-marketing-agency-lagos/">Content Strategy <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">05</span><a class="t" href="/video-production-company-lagos/">Content Production <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">06</span><a class="t" href="/video-production-company-lagos/">Creative Campaigns <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">07</span><a class="t" href="/digital-advertising-agency-lagos/">Performance Marketing <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">08</span><a class="t" href="/influencer-marketing-agency-nigeria/">Influencer Marketing <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">09</span><a class="t" href="/branding-agency-lagos/">Brand Communications <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">10</span><a class="t" href="/digital-advertising-agency-lagos/">Growth Consulting <span class="green" aria-hidden="true">→</span></a></div>
-          <div class="svc"><span class="n">11</span><a class="t" href="/digital-skills-training/">Digital Skills Training <span class="green" aria-hidden="true">→</span></a></div>
+          <div class="svc"><span class="n">01</span><a class="t" href="/social-media-marketing-agency-lagos/">Social Media Marketing <span class="green" aria-hidden="true">→</span></a></div>
+          <div class="svc"><span class="n">02</span><a class="t" href="/branding-agency-lagos/">Branding <span class="green" aria-hidden="true">→</span></a></div>
+          <div class="svc"><span class="n">03</span><a class="t" href="/video-production-company-lagos/">Video Production <span class="green" aria-hidden="true">→</span></a></div>
+          <div class="svc"><span class="n">04</span><a class="t" href="/digital-advertising-agency-lagos/">Google &amp; Meta Ads <span class="green" aria-hidden="true">→</span></a></div>
+          <div class="svc"><span class="n">05</span><a class="t" href="/influencer-marketing-agency-nigeria/">Influencer Marketing <span class="green" aria-hidden="true">→</span></a></div>
+          <div class="svc"><span class="n">06</span><a class="t" href="/fintech-marketing-agency-nigeria/">Fintech &amp; Financial Services Marketing <span class="green" aria-hidden="true">→</span></a></div>
+          <div class="svc"><span class="n">07</span><a class="t" href="/digital-skills-training/">Digital Skills Training <span class="green" aria-hidden="true">→</span></a></div>
         </div>
-        <p style="margin-top:26px"><a class="btn ghost" href="/fintech-marketing-agency-nigeria/">Fintech &amp; Financial Services Marketing →</a></p>
       </div>
       <div class="photo" role="img" aria-label="Video production studio with green screen"></div>
     </div>
   </div>
 </section>
 
-<!-- 07 HOW WE THINK -->
-<section class="think" id="think">
-  <div class="wrap">
-    <div class="eyebrow"><span class="num">07</span><span class="rule"></span><span class="eyebrow-label">How We Think</span></div>
-    <div class="grid">
-      <div class="steps reveal">
-        <div class="step"><div class="bubble"><img src="assets/ic_business.png" alt=""></div><div><h4>Your <span class="green">Business</span></h4><p>We understand your business inside and out.</p></div></div>
-        <div class="step"><div class="bubble"><img src="assets/ic_audience.png" alt=""></div><div><h4>Your <span class="green">Audience</span></h4><p>We know who you're talking to and what matters to them.</p></div></div>
-        <div class="step"><div class="bubble"><img src="assets/ic_challenge.png" alt=""></div><div><h4>Your <span class="green">Challenge</span></h4><p>We dig deep to find the real problem to solve.</p></div></div>
-        <div class="step"><div class="bubble"><img src="assets/ic_opportunity.png" alt=""></div><div><h4>Your <span class="green">Opportunity</span></h4><p>We uncover the right opportunity that creates real impact.</p></div></div>
-        <div class="step"><div class="bubble"><img src="assets/ic_strategy2.png" alt=""></div><div><h4>Your <span class="green">Strategy</span></h4><p>We craft a strategy built to win and built for you.</p></div></div>
-      </div>
-      <div class="panel reveal">
-        <h2>No two businesses should get the same <span class="green">solution.</span></h2>
-        <hr class="hr">
-        <p class="lead">We don't start with a service to sell.<br>We start with a problem to solve.</p>
-        <div class="door"><img src="assets/path.jpg" alt="Glowing green path leading to an open door" loading="lazy"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 08 HOW WE WORK -->
 <section class="process" id="process">
   <div class="wrap">
-    <div class="eyebrow"><span class="num">08</span><span class="rule"></span><span class="eyebrow-label">How We Work</span></div>
+    <div class="eyebrow"><span class="num">03</span><span class="rule"></span><span class="eyebrow-label">How We Work</span></div>
     <div class="top">
       <div class="reveal">
         <h2>Our Process<br><span class="green">Your Growth.</span></h2>
         <hr class="hr">
-        <p class="lead">A clear process, collaborative by design, built to deliver real impact.</p>
+        <p class="lead">Every brief starts with your business, your audience and the problem to solve, so no two clients get the same plan.</p>
       </div>
       <div class="reveal"><img src="assets/team.webp" alt="Crea8Hub team in a working session" loading="lazy"></div>
     </div>
@@ -646,13 +582,13 @@ footer a:hover{color:var(--green)}
 <section class="work" id="work">
   <img class="brush" src="assets/brush.webp" alt="" loading="lazy">
   <div class="wrap">
-    <div class="eyebrow"><span class="num">10</span><span class="rule"></span><span class="eyebrow-label">The Work</span></div>
+    <div class="eyebrow"><span class="num">04</span><span class="rule"></span><span class="eyebrow-label">The Work</span></div>
     <div class="head">
       <div class="reveal">
         <h2>Ideas in<br><span class="green">Action.</span></h2>
         <hr class="hr">
       </div>
-      <p class="lead reveal">A cross section of campaigns we worked on — for brands across finance, telecoms, FMCG and public sector.</p>
+      <p class="lead reveal">A cross-section of our campaigns. We work with brands in every industry, with particular depth in finance, sports and fashion.</p>
     </div>
     <div class="frame reveal">
       <div class="gallery">
@@ -679,7 +615,7 @@ footer a:hover{color:var(--green)}
 <!-- 12 CLIENTS -->
 <section class="clients" id="clients">
   <div class="wrap">
-    <div class="eyebrow"><span class="num">12</span><span class="rule"></span><span class="eyebrow-label">Who We Work With</span></div>
+    <div class="eyebrow"><span class="num">05</span><span class="rule"></span><span class="eyebrow-label">Who We Work With</span></div>
     <div class="grid">
       <div class="reveal">
         <h2>We've worked with ambitious brands <span class="green">across industries.</span></h2>
@@ -688,7 +624,6 @@ footer a:hover{color:var(--green)}
           <img loading="lazy" src="assets/logo_bat.png" alt="BAT Nigeria">
           <img loading="lazy" src="assets/logo_palmpay.png" alt="PalmPay">
           <img loading="lazy" src="assets/logo_dkk.png" alt="DKK">
-          <img loading="lazy" src="assets/logo_opay.png" alt="OPay">
           <img loading="lazy" src="assets/logo_stanbic.png" alt="Stanbic IBTC Pension Managers">
           <img loading="lazy" src="assets/logo_diplomat.png" alt="Diplomat Oral Care">
           <img loading="lazy" src="assets/logo_metropolitan.png" alt="Metropolitan">
@@ -703,15 +638,14 @@ footer a:hover{color:var(--green)}
 <!-- 14 CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap">
-    <div class="eyebrow"><span class="num">14</span><span class="rule"></span><span class="eyebrow-label">Let's Build Something Great</span></div>
+    <div class="eyebrow"><span class="num">06</span><span class="rule"></span><span class="eyebrow-label">Let's Build Something Great</span></div>
     <div class="grid">
       <div class="reveal">
         <h2>Let's<br>create <span class="green">impact</span><br>together.</h2>
         <hr class="hr">
         <div class="contact-list">
-          <a href="https://www.crea8hub.com/" target="_blank" rel="noopener"><img src="assets/ic_web.png" alt="">www.crea8hub.com</a>
           <a href="tel:+2348060599741"><img src="assets/ic_phone.png" alt="">08060599741</a>
-          <a href="mailto:info@crea8hub.com"><img src="assets/ic_web.png" alt="">info@crea8hub.com</a>
+          <a href="mailto:info@crea8hub.com"><img src="assets/ic_mail.svg" alt="">info@crea8hub.com</a>
           <span><img src="assets/ic_pin.png" alt="">Lagos, Nigeria</span>
         </div>
         <div class="cta-pair"><a href="https://wa.me/2348060599741?text=Hi%20Crea8Hub%2C%20I%27d%20like%20to%20start%20a%20project." class="btn" target="_blank" rel="noopener">Start a Project on WhatsApp</a><a href="https://crea8hub.zohobookings.com/5011971000000037010" class="btn ghost" target="_blank" rel="noopener">Book a free 30-min call</a></div>
