@@ -466,6 +466,14 @@ footer a:hover{color:var(--green)}
 .cr-none{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 0;margin-top:26px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
 .cr-none p{margin:0;max-width:60ch}
 .cr-none b{display:block;font-family:var(--head);font-size:20px;margin-bottom:6px}
+.cr-role{border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark);padding:30px 0;margin-top:26px}
+.cr-role h3{font-size:clamp(24px,2.6vw,32px);font-weight:800;margin:0}
+.cr-role .cr-meta{list-style:none;padding:0;margin:14px 0 20px;display:flex;flex-wrap:wrap;gap:8px}
+.cr-role .cr-meta li{font-size:14px;padding:6px 12px;border:1px solid var(--line-dark);border-radius:999px;color:#e7e7e3}
+.cr-role p{margin:0 0 14px;max-width:70ch;color:var(--muted-dark)}
+.cr-role p b{color:#fff}
+.cr-role a.mail{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.cr-role a.mail:hover{color:var(--green)}
 @media (max-width:760px){.cr-mv{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="/assets/site-nav.css">
@@ -527,10 +535,13 @@ footer a:hover{color:var(--green)}
   <div class="wrap block">
     <div class="eyebrow"><span class="num">03</span><span class="rule"></span><span class="eyebrow-label">Open Roles</span></div>
     <h2>Roles we’re <span class="green">hiring for</span></h2>
-    <div class="cr-none" style="border-color:var(--line-dark)">
-      <p><b>No open roles right now.</b>When we’re hiring, the roles will be listed here first. If you think you’d make a good Crea8or, send us an open application anyway and we’ll look at it when a role comes up.</p>
-      <a href="#talk-join" class="btn" data-talk="join">Send an open application</a>
-    </div>
+    <article class="cr-role">
+      <h3>Creative Intern</h3>
+      <ul class="cr-meta"><li>Remote (Nigeria)</li><li>Paid</li><li>6 months</li></ul>
+      <p>Design social graphics, carousels and stories, shoot and edit Reels and TikToks, help shape content ideas and campaigns, and write captions with the content team.</p>
+      <p>You’ll need a portfolio (school, personal or freelance work is fine), comfort with at least one design tool and one video editor, your own laptop and steady internet, and good communication. Students, recent graduates and self-taught creatives are welcome.</p>
+      <p><b>To apply:</b> email your CV and portfolio link to <a class="mail" href="mailto:info@crea8hub.com?subject=Creative%20Intern%20Application">info@crea8hub.com</a> with the subject “Creative Intern Application”.</p>
+    </article>
   </div>
 </section>
 
