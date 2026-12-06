@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var WA = 'https://wa.me/2348060599741?text=';
+  var WA = 'https://wa.me/2347240969663?text=';
   var STORE = 'c8h-brand-health-v1';
   var ARCON = '<a href="https://www.crea8hub.com/apps/arcon-approval-guide/" target="_blank" rel="noopener">ARCON approval guide</a>';
   var CAL = '<a href="https://www.crea8hub.com/apps/campaign-calendar/" target="_blank" rel="noopener">campaign calendar</a>';

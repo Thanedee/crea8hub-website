@@ -2,7 +2,7 @@
 (function(){
   if(window.__c8talk)return;window.__c8talk=1;
   var KEY='b95e6710-46ed-4d03-9cc9-b4fd565e7ec3';
-  var WA='2348060599741';
+  var WA='2347240969663';
   var MAIL='info@crea8hub.com';
   var BOOK='https://crea8hub.zohobookings.com/5011971000000037010';
   var SERVICES=['Social media marketing','Branding','Video production','Google & Meta ads','Influencer marketing','Fintech marketing','Digital skills training'];
@@ -106,8 +106,8 @@
       '<button class="lt-door" type="button" data-go="join"><small>Careers</small><b>I’d like to be a Crea8or.</b><i>'+ARROW+'</i></button>'+
       '<div class="lt-door lt-hi"><div><small>Anything else</small><b>Just saying hi.</b></div><div class="lt-chips">'+
         '<a class="lt-chip" href="mailto:'+MAIL+'"><span>Email</span>'+MAIL+'</a>'+
-        '<a class="lt-chip" href="https://wa.me/'+WA+'" target="_blank" rel="noopener"><span>WhatsApp</span>+234 806 059 9741</a>'+
-        '<a class="lt-chip" href="tel:+'+WA+'"><span>Call</span>0806 059 9741</a>'+
+        '<a class="lt-chip" href="https://wa.me/'+WA+'" target="_blank" rel="noopener"><span>WhatsApp</span>+234 724 096 9663</a>'+
+        '<a class="lt-chip" href="tel:+'+WA+'"><span>Call</span>0724 096 9663</a>'+
       '</div></div>'+
     '</div>';
     [].forEach.call(inner.querySelectorAll('[data-go]'),function(b){b.onclick=function(){form(b.getAttribute('data-go'))}});
@@ -199,7 +199,7 @@
   function done(name,via){
     var first=esc(name.split(/\s+/)[0]);
     inner.innerHTML='<div class="lt-done"><p class="lt-k">'+(via==='email'?'Message sent':'Over to WhatsApp')+'</p><h2>Thanks, '+first+'.</h2><p>'+
-      (via==='email'?'Your message is with us and we’ll reply by email. If it’s urgent, WhatsApp us on +234 806 059 9741.':'WhatsApp should have opened with your message ready. Press send there and we’ll pick it up. If it didn’t open, message us on +234 806 059 9741.')+
+      (via==='email'?'Your message is with us and we’ll reply by email. If it’s urgent, WhatsApp us on +234 724 096 9663.':'WhatsApp should have opened with your message ready. Press send there and we’ll pick it up. If it didn’t open, message us on +234 724 096 9663.')+
       '</p><button class="lt-btn ghost" type="button">Back to the site</button></div>';
     inner.querySelector('button').onclick=close;inner.querySelector('button').focus();scroller.scrollTop=0;
   }

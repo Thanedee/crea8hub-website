@@ -51,7 +51,7 @@
     }
     out.innerHTML = '<p class="verdict ' + cls + '">' + verdict + "</p><ul>" + items.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>" +
       '<p class="small">Based on public information as of October 2026. Confirm with ARCON before you rely on it.</p>' +
-      '<p style="margin-top:16px"><a class="btn small" target="_blank" rel="noopener" href="https://wa.me/2348060599741?text=' +
+      '<p style="margin-top:16px"><a class="btn small" target="_blank" rel="noopener" href="https://wa.me/2347240969663?text=' +
       encodeURIComponent("Hi Crea8Hub, I need help with ARCON approval for an advert on " + (WHERE[where] || "") + ".") + '">Ask us about this</a></p>';
   }
   form.addEventListener("change", update);

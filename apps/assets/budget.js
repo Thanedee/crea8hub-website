@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var WA = 'https://wa.me/2348060599741';
+  var WA = 'https://wa.me/2347240969663';
   var STORE = 'c8h-budget-v1';
   var VAT = 0.075;
   var FREQ = 2.5;

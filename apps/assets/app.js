@@ -14,7 +14,7 @@
   var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var SHORT = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  var WA = "https://wa.me/2348060599741?text=";
+  var WA = "https://wa.me/2347240969663?text=";
 
   function parse(d) { var p = d.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
   function iso(dt) { return dt.getFullYear() + "-" + pad(dt.getMonth() + 1) + "-" + pad(dt.getDate()); }

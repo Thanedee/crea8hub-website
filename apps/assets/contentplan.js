@@ -6,7 +6,7 @@
   if (!D || !form) return;
 
   var KEY = "c8h-contentplan-v1";
-  var WA = "https://wa.me/2348060599741?text=";
+  var WA = "https://wa.me/2347240969663?text=";
   var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   var SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
