@@ -490,6 +490,21 @@ footer a:hover{color:var(--green)}
 .hero-img img{transition:none}
 </style>
 <link rel="stylesheet" href="/assets/site-nav.css">
+<style id="hero-wide">
+/* Large-screen fixes (Dec 2026): one shared width, photo anchored to the base of the hero, type that scales up */
+@media (min-width:1500px){:root{--maxw:1440px}}
+@media (min-width:2200px){:root{--maxw:1600px}}
+@media (min-width:901px){
+ .hero{align-items:stretch;padding-bottom:0;min-height:min(88vh,920px)}
+ .hero .wrap{align-items:end}
+ .hero-copy{align-self:center;padding-bottom:clamp(40px,6vw,96px)}
+ .hero-img{align-self:end;line-height:0}
+ .hero-img img{display:block;max-height:calc(min(88vh,920px) - 40px);width:auto;max-width:100%;margin-left:auto}
+ .hero h1{font-size:clamp(34px,3.6vw,72px)}
+ .hero .tag{font-size:clamp(12px,.85vw,17px);padding-top:clamp(36px,2.6vw,56px)}
+ .hero .btn{font-size:clamp(12px,.75vw,15px);padding:clamp(16px,1.1vw,22px) clamp(24px,1.8vw,36px)}
+}
+</style>
 </head>
 <body>
 
