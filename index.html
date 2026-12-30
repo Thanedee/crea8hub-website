@@ -48,7 +48,7 @@ var m=location.pathname.match(/^\/apps\/([^\/]+)\//);if(m){var used=false;var u=
 <meta name="twitter:description" content="Ideas that move businesses forward. Strategy, creative, content and performance marketing for ambitious brands in Nigeria.">
 <meta name="twitter:image" content="https://www.crea8hub.com/og-image.jpg">
 
-<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-760.webp" imagesrcset="assets/hero-480.webp 480w, assets/hero-640.webp 640w, assets/hero-760.webp 760w" imagesizes="(max-width: 860px) min(calc(100vw - 48px), 460px), 45vw" fetchpriority="high">
 
 <!-- Business details for search engines -->
 <script type="application/ld+json">
@@ -211,7 +211,7 @@ body{
   font-family:var(--body);font-size:17px;line-height:1.65;
   -webkit-font-smoothing:antialiased;overflow-x:hidden;
 }
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit;text-decoration:none}
 
 /* ---------- shared ---------- */
@@ -361,7 +361,7 @@ header.nav{
 .svc .t{font-size:clamp(15px,1.4vw,18px)}
 a.t:hover{color:var(--green)}
 .foot-services{flex-basis:100%;order:3}
-.services .photo{background:url('assets/studio.jpg') center/cover no-repeat;border-left:4px solid var(--green);min-height:420px}
+.services .photo{background:url('assets/studio-s.webp') center/cover no-repeat;border-left:4px solid var(--green);min-height:420px}
 @media (max-width:860px){
   .services .split{grid-template-columns:1fr}
   .services .list-col{padding-right:0}
@@ -473,6 +473,7 @@ footer a:hover{color:var(--green)}
 /* ---------- reveal ---------- */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
+.hero .reveal{opacity:1;transform:none;transition:none}
 @media (prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;transition:none}
   html{scroll-behavior:auto}
@@ -532,7 +533,7 @@ footer a:hover{color:var(--green)}
       <h1>Ideas That Move<br><span class="green">Businesses Forward</span><span class="tag" style="display:block">Digital Marketing &amp; Branding<br>Agency in Lagos, Nigeria</span></h1>
       <p style="margin-top:34px"><a href="#contact" class="btn" data-talk>Start a Project</a></p>
     </div>
-    <div class="hero-img reveal"><img src="assets/hero.webp" alt="Portrait of a woman covered in bright colour powder, Crea8Hub creative" fetchpriority="high"></div>
+    <div class="hero-img reveal"><img width="760" height="855" src="assets/hero-760.webp" srcset="assets/hero-480.webp 480w, assets/hero-640.webp 640w, assets/hero-760.webp 760w" sizes="(max-width: 860px) min(calc(100vw - 48px), 460px), 45vw" alt="Portrait of a woman covered in bright colour powder, Crea8Hub creative" fetchpriority="high"></div>
   </div>
 </section>
 
@@ -550,7 +551,7 @@ footer a:hover{color:var(--green)}
           <p>Want to see where your market stands first? Read our <a href="/blog/nigeria-marketing-statistics-2026/">Nigeria marketing statistics for 2026</a> or try our <a href="/apps/">free marketing tools</a>.</p>
         </div>
       </div>
-      <div class="reveal"><img src="assets/collage.webp" alt="Collage of brand and marketing work by Crea8Hub" loading="lazy"></div>
+      <div class="reveal"><img width="900" height="599" src="assets/collage-s.webp" alt="Collage of brand and marketing work by Crea8Hub" loading="lazy"></div>
     </div>
     <div class="pillars reveal">
       <span>Strategy</span><span class="x">✕</span>
@@ -590,21 +591,21 @@ footer a:hover{color:var(--green)}
         <h2>Our Process<br><span class="green">Your Growth.</span></h2>
         <p class="lead">Every brief starts with your business, your audience and the problem to solve, so no two clients get the same plan.</p>
       </div>
-      <div class="reveal"><img src="assets/team.webp" alt="Crea8Hub team in a working session" loading="lazy"></div>
+      <div class="reveal"><img width="900" height="599" src="assets/team-s.webp" alt="Crea8Hub team in a working session" loading="lazy"></div>
     </div>
     <div class="flow">
-      <div class="node reveal"><div class="circle"><img src="assets/ic_understand.png" alt=""></div><div class="txt"><span class="n">01</span><h4>Understand</h4><p>We learn about your business, market and audience.</p></div></div>
-      <div class="node reveal"><div class="circle"><img src="assets/ic_strategise.png" alt=""></div><div class="txt"><span class="n">02</span><h4>Strategise</h4><p>We identify opportunities and create the roadmap.</p></div></div>
-      <div class="node reveal"><div class="circle"><img src="assets/ic_create.png" alt=""></div><div class="txt"><span class="n">03</span><h4>Create</h4><p>We turn insights into powerful ideas and content.</p></div></div>
-      <div class="node reveal"><div class="circle"><img src="assets/ic_execute.png" alt=""></div><div class="txt"><span class="n">04</span><h4>Execute</h4><p>We bring the strategy to life across the right channels.</p></div></div>
-      <div class="node reveal"><div class="circle"><img src="assets/ic_optimise.png" alt=""></div><div class="txt"><span class="n">05</span><h4>Optimise</h4><p>We measure, learn and improve for better results.</p></div></div>
+      <div class="node reveal"><div class="circle"><img width="96" height="96" src="assets/ic_understand-s.webp" alt=""></div><div class="txt"><span class="n">01</span><h4>Understand</h4><p>We learn about your business, market and audience.</p></div></div>
+      <div class="node reveal"><div class="circle"><img width="96" height="96" src="assets/ic_strategise-s.webp" alt=""></div><div class="txt"><span class="n">02</span><h4>Strategise</h4><p>We identify opportunities and create the roadmap.</p></div></div>
+      <div class="node reveal"><div class="circle"><img width="96" height="96" src="assets/ic_create-s.webp" alt=""></div><div class="txt"><span class="n">03</span><h4>Create</h4><p>We turn insights into powerful ideas and content.</p></div></div>
+      <div class="node reveal"><div class="circle"><img width="96" height="96" src="assets/ic_execute-s.webp" alt=""></div><div class="txt"><span class="n">04</span><h4>Execute</h4><p>We bring the strategy to life across the right channels.</p></div></div>
+      <div class="node reveal"><div class="circle"><img width="96" height="96" src="assets/ic_optimise-s.webp" alt=""></div><div class="txt"><span class="n">05</span><h4>Optimise</h4><p>We measure, learn and improve for better results.</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- 10 THE WORK -->
 <section class="work" id="work">
-  <img class="brush" src="assets/brush.webp" alt="" loading="lazy">
+  <img width="900" height="299" class="brush" src="assets/brush-s.webp" alt="" loading="lazy">
   <div class="wrap">
     <div class="eyebrow" aria-hidden="true"><span class="bar"></span></div>
     <div class="head">
@@ -615,21 +616,21 @@ footer a:hover{color:var(--green)}
     </div>
     <div class="frame reveal">
       <div class="gallery">
-        <figure><img loading="lazy" src="assets/w1.jpg" alt="PalmPay debit card campaign: woman holding a PalmPay Verve card"></figure>
-        <figure><img loading="lazy" src="assets/w8.jpg" alt="PalmPay branded exhibition booth at an event"></figure>
-        <figure><img loading="lazy" src="assets/w5.jpg" alt="Animated social media video with a cartoon character on a phone call"></figure>
-        <figure><img loading="lazy" src="assets/w12.jpg" alt="PalmPay campaign portrait of a man seated on a sofa"></figure>
-        <figure><img loading="lazy" src="assets/w2.jpg" alt="Visa on Arrival print advert featuring the Lekki-Ikoyi Link Bridge, Lagos"></figure>
-        <figure><img loading="lazy" src="assets/w9.jpg" alt="Mastercard Nigeria 60th Independence anniversary post with a 1961 one-shilling coin"></figure>
-        <figure><img loading="lazy" src="assets/w6.jpg" alt="Social video with a presenter and an &quot;11 million naira in interest&quot; caption"></figure>
-        <figure><img loading="lazy" src="assets/w13.jpg" alt="Conference room set up for a marketing presentation"></figure>
-        <figure><img loading="lazy" src="assets/w3.jpg" alt="Still from a brand video shot in a restaurant"></figure>
-        <figure><img loading="lazy" src="assets/w10.jpg" alt="Ice cream social media post: &quot;Who said you can't buy happiness?&quot;"></figure>
-        <figure><img loading="lazy" src="assets/w15.jpg" alt="Audience at a PalmPay event in a purple-themed hall"></figure>
-        <figure><img loading="lazy" src="assets/w4.jpg" alt="Kanekalon &quot;Crowning Queens&quot; hair campaign print advert"></figure>
-        <figure><img loading="lazy" src="assets/w14.jpg" alt="&quot;Don't hear results from prison&quot; 2019 election voter-card awareness poster"></figure>
-        <figure><img loading="lazy" src="assets/w7.jpg" alt="MainOne Mother's Day social media post"></figure>
-        <figure><img loading="lazy" src="assets/w11.jpg" alt="Interview video still featuring Don Jazzy"></figure>
+        <figure><img width="560" height="687" loading="lazy" src="assets/w1-s.webp" alt="PalmPay debit card campaign: woman holding a PalmPay Verve card"></figure>
+        <figure><img width="560" height="480" loading="lazy" src="assets/w8-s.webp" alt="PalmPay branded exhibition booth at an event"></figure>
+        <figure><img width="521" height="878" loading="lazy" src="assets/w5-s.webp" alt="Animated social media video with a cartoon character on a phone call"></figure>
+        <figure><img width="560" height="987" loading="lazy" src="assets/w12-s.webp" alt="PalmPay campaign portrait of a man seated on a sofa"></figure>
+        <figure><img width="403" height="571" loading="lazy" src="assets/w2-s.webp" alt="Visa on Arrival print advert featuring the Lekki-Ikoyi Link Bridge, Lagos"></figure>
+        <figure><img width="446" height="547" loading="lazy" src="assets/w9-s.webp" alt="Mastercard Nigeria 60th Independence anniversary post with a 1961 one-shilling coin"></figure>
+        <figure><img width="560" height="300" loading="lazy" src="assets/w6-s.webp" alt="Social video with a presenter and an &quot;11 million naira in interest&quot; caption"></figure>
+        <figure><img width="515" height="956" loading="lazy" src="assets/w13-s.webp" alt="Conference room set up for a marketing presentation"></figure>
+        <figure><img width="560" height="315" loading="lazy" src="assets/w3-s.webp" alt="Still from a brand video shot in a restaurant"></figure>
+        <figure><img width="380" height="381" loading="lazy" src="assets/w10-s.webp" alt="Ice cream social media post: &quot;Who said you can't buy happiness?&quot;"></figure>
+        <figure><img width="560" height="318" loading="lazy" src="assets/w15-s.webp" alt="Audience at a PalmPay event in a purple-themed hall"></figure>
+        <figure><img width="387" height="548" loading="lazy" src="assets/w4-s.webp" alt="Kanekalon &quot;Crowning Queens&quot; hair campaign print advert"></figure>
+        <figure><img width="321" height="468" loading="lazy" src="assets/w14-s.webp" alt="&quot;Don't hear results from prison&quot; 2019 election voter-card awareness poster"></figure>
+        <figure><img width="450" height="451" loading="lazy" src="assets/w7-s.webp" alt="MainOne Mother's Day social media post"></figure>
+        <figure><img width="200" height="150" loading="lazy" src="assets/w11-s.webp" alt="Interview video still featuring Don Jazzy"></figure>
       </div>
     </div>
   </div>
@@ -643,16 +644,16 @@ footer a:hover{color:var(--green)}
       <div class="reveal">
         <h2>We've worked with ambitious brands <span class="green">across industries.</span></h2>
         <div class="logos">
-          <img loading="lazy" src="assets/logo_bat.png" alt="BAT Nigeria">
-          <img loading="lazy" src="assets/logo_palmpay.png" alt="PalmPay">
-          <img loading="lazy" src="assets/logo_dkk.png" alt="DKK">
-          <img loading="lazy" src="assets/logo_stanbic.png" alt="Stanbic IBTC Pension Managers">
-          <img loading="lazy" src="assets/logo_diplomat.png" alt="Diplomat Oral Care">
-          <img loading="lazy" src="assets/logo_metropolitan.png" alt="Metropolitan">
-          <img loading="lazy" src="assets/logo_snapnet.png" alt="Snapnet">
+          <img width="300" height="164" loading="lazy" src="assets/logo_bat-s.webp" alt="BAT Nigeria">
+          <img width="300" height="91" loading="lazy" src="assets/logo_palmpay-s.webp" alt="PalmPay">
+          <img width="264" height="241" loading="lazy" src="assets/logo_dkk-s.webp" alt="DKK">
+          <img width="300" height="96" loading="lazy" src="assets/logo_stanbic-s.webp" alt="Stanbic IBTC Pension Managers">
+          <img width="264" height="247" loading="lazy" src="assets/logo_diplomat-s.webp" alt="Diplomat Oral Care">
+          <img width="300" height="105" loading="lazy" src="assets/logo_metropolitan-s.webp" alt="Metropolitan">
+          <img width="300" height="102" loading="lazy" src="assets/logo_snapnet-s.webp" alt="Snapnet">
         </div>
       </div>
-      <div class="reveal"><img loading="lazy" src="assets/handshake.webp" alt="Handshake collage representing client partnerships"></div>
+      <div class="reveal"><img width="900" height="599" loading="lazy" src="assets/handshake-s.webp" alt="Handshake collage representing client partnerships"></div>
     </div>
   </div>
 </section>
@@ -665,13 +666,13 @@ footer a:hover{color:var(--green)}
       <div class="reveal">
         <h2>Let's<br>create <span class="green">impact</span><br>together.</h2>
         <div class="contact-list">
-          <a href="tel:+2347240969663"><img src="assets/ic_phone.png" alt="">07240969663</a>
+          <a href="tel:+2347240969663"><img width="96" height="96" src="assets/ic_phone-s.webp" alt="">07240969663</a>
           <a href="mailto:info@crea8hub.com"><img src="assets/ic_mail.svg" alt="">info@crea8hub.com</a>
-          <span><img src="assets/ic_pin.png" alt="">Lagos, Nigeria</span>
+          <span><img width="96" height="96" src="assets/ic_pin-s.webp" alt="">Lagos, Nigeria</span>
         </div>
         <div class="cta-pair"><a href="#contact" class="btn" data-talk>Start a project</a><a href="https://crea8hub.zohobookings.com/5011971000000037010" class="btn ghost" target="_blank" rel="noopener">Book a free 30-min call</a></div>
       </div>
-      <div class="reveal"><img class="bulb" loading="lazy" src="assets/bulb.webp" alt="Hand holding a lit bulb"></div>
+      <div class="reveal"><img width="900" height="609" class="bulb" loading="lazy" src="assets/bulb-s.webp" alt="Hand holding a lit bulb"></div>
     </div>
   </div>
 </section>
@@ -692,7 +693,7 @@ footer a:hover{color:var(--green)}
 
 <footer>
   <div class="wrap inner">
-    <img src="assets/logo.png" alt="Crea8Hub">
+    <img width="352" height="91" src="assets/logo.png" alt="Crea8Hub">
     <p>Ideas that move businesses forward · Lagos, Nigeria</p>
     <p class="foot-services"><a href="/social-media-marketing-agency-lagos/">Social Media Marketing</a> · <a href="/branding-agency-lagos/">Branding</a> · <a href="/video-production-company-lagos/">Video Production</a> · <a href="/digital-advertising-agency-lagos/">Google &amp; Meta Ads</a> · <a href="/influencer-marketing-agency-nigeria/">Influencer Marketing</a> · <a href="/fintech-marketing-agency-nigeria/">Fintech Marketing</a> · <a href="/digital-skills-training/">Digital Skills Training</a></p>
     <p><a href="https://www.crea8hub.com/" target="_blank" rel="noopener">www.crea8hub.com</a> · <a href="tel:+2347240969663">07240969663</a> · <a href="mailto:info@crea8hub.com">info@crea8hub.com</a> · <a href="/blog/">Blog</a> · <a href="/newsletter/">Newsletter</a> · <a href="/careers/">Careers</a> · <a href="/privacy-policy/">Privacy policy</a></p>
