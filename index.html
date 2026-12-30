@@ -48,6 +48,9 @@ var m=location.pathname.match(/^\/apps\/([^\/]+)\//);if(m){var used=false;var u=
 <meta name="twitter:description" content="Ideas that move businesses forward. Strategy, creative, content and performance marketing for ambitious brands in Nigeria.">
 <meta name="twitter:image" content="https://www.crea8hub.com/og-image.jpg">
 
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/raleway-latin-800-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/raleway-latin-700-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/lato-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="image" href="assets/hero-760.webp" imagesrcset="assets/hero-480.webp 480w, assets/hero-640.webp 640w, assets/hero-760.webp 760w" imagesizes="(max-width: 860px) min(calc(100vw - 48px), 460px), 45vw" fetchpriority="high">
 
 <!-- Business details for search engines -->
@@ -181,6 +184,11 @@ var m=location.pathname.match(/^\/apps\/([^\/]+)\//);if(m){var used=false;var u=
 </script>
 <style>
 /* ---------- self-hosted fonts (no external requests) ---------- */
+@font-face{font-family:'Raleway Fallback';font-weight:700 800;src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('LiberationSans-Bold');size-adjust:96.2%;ascent-override:97.8%;descent-override:24.4%;line-gap-override:0%}
+@font-face{font-family:'Raleway Fallback';font-weight:600;src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('LiberationSans-Bold');size-adjust:95.4%;ascent-override:98.5%;descent-override:24.5%;line-gap-override:0%}
+@font-face{font-family:'Raleway Fallback';font-weight:400;src:local('Arial'),local('ArialMT'),local('Liberation Sans'),local('LiberationSans');size-adjust:104.4%;ascent-override:90.1%;descent-override:22.4%;line-gap-override:0%}
+@font-face{font-family:'Lato Fallback';font-weight:400;src:local('Arial'),local('ArialMT'),local('Liberation Sans'),local('LiberationSans');size-adjust:95.7%;ascent-override:103.1%;descent-override:22.3%;line-gap-override:0%}
+@font-face{font-family:'Lato Fallback';font-weight:700;src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('LiberationSans-Bold');size-adjust:91.3%;ascent-override:108%;descent-override:23.3%;line-gap-override:0%}
 @font-face{font-family:'Raleway';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/raleway-latin-400-normal.woff2') format('woff2')}
 @font-face{font-family:'Raleway';font-style:normal;font-weight:600;font-display:swap;src:url('assets/fonts/raleway-latin-600-normal.woff2') format('woff2')}
 @font-face{font-family:'Raleway';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/raleway-latin-700-normal.woff2') format('woff2')}
@@ -201,8 +209,8 @@ var m=location.pathname.match(/^\/apps\/([^\/]+)\//);if(m){var used=false;var u=
   --line-dark:rgba(255,255,255,.16);
   --maxw:1280px;
   --pad:clamp(20px,5vw,80px);
-  --head:'Raleway',"Helvetica Neue",Arial,sans-serif;
-  --body:'Lato',"Helvetica Neue",Arial,sans-serif;
+  --head:'Raleway','Raleway Fallback',"Helvetica Neue",Arial,sans-serif;
+  --body:'Lato','Lato Fallback',"Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
